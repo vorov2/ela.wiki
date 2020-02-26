@@ -24,7 +24,8 @@ x = 12p
 y = 12P
 ```
 
-## Notes on implementation of literal functions When Ela sees an occurence of a custom literal expression, such as `12p` in the examples above it doesn't parse this expression at all. Therefore a literal function should always accept just a single argument and this argument is always of type `String`.
+## Notes on implementation of literal functions 
+When Ela sees an occurence of a custom literal expression, such as `12p` in the examples above it doesn't parse this expression at all. Therefore a literal function should always accept just a single argument and this argument is always of type `String`.
 This string doesn't include a literal postfix, e.g. when somebody defines a number like so: `12p`, a literal function `literal'p` would received a single argument `"12"` of type `String`.
 
 The string, provided to the literal function, should be manually parsed inside the function. In a lot of cases it is possible to used standard `prelude.read` function for that, just like in the example of peano number literal function above.
