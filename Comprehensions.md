@@ -1,5 +1,3 @@
-# Comprehensions
-
 ## Introduction
 This article discusses comprehensions in Ela. 
 
