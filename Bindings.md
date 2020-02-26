@@ -1,5 +1,3 @@
-# Bindings 
-
 ## Introduction
 This article discusses bindings (similar to variable declarations in imperative languages) in Ela. 
 
