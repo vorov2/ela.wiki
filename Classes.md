@@ -1,5 +1,3 @@
-# Classes
-
 ## Introduction
 A concept of _classes_ in Ela is similar to the concept of _typeclasses_ in Haskell.
 
