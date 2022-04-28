@@ -7,7 +7,8 @@ Booleans can be created using `true` and `false` literals:
 t = true
 f = false
 ```
-Unlike many other languages booleans in Ela don't support explicit conversion to/from integer numbers. //br
+Unlike many other languages booleans in Ela don't support explicit conversion to/from integer numbers.
+
 One can use prelude functions `not`, `==` and `<>` with booleans: 
 ```
 not true == false
